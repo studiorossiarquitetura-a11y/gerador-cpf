@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de CPF Válido - Grátis e Online</title>
+    <meta name="description" content="Gere CPF válido para testes de sistemas. Rápido, seguro e gratuito.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="logo">
+                <span class="logo-icon">🎲</span>
+                <span>CPF Tools</span>
+            </a>
+            <button class="theme-toggle" onclick="toggleTheme()">
+                <span id="themeIcon">🌙</span>
+            </button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-badge">
+            <span>✨ 100% Gratuito • Sem Cadastro</span>
+        </div>
+        <h1>Gerador de CPF Válido</h1>
+        <p>Crie CPFs válidos para testes de sistemas. Rápido, seguro e gratuito.</p>
+    </section>
+
+    <section class="generator-container">
+        <div class="generator-card">
+            <div class="alert">
+                <span class="alert-icon">⚠️</span>
+                <div class="alert-content">
+                    <strong>Apenas para testes!</strong>
+                    <p>Use somente para desenvolvimento e testes de sistemas. É crime usar para fraudes.</p>
+                </div>
+            </div>
+
+            <div class="cpf-display" id="cpfDisplay">
+                <div class="cpf-watermark">APENAS TESTE</div>
+                <div class="cpf-number" id="cpfNumber">000.000.000-00</div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-primary" onclick="generateCPF()">
+                    🎲 Gerar CPF
+                </button>
+                <button class="btn btn-secondary" id="btnCopy" onclick="copyCPF()">
+                    📋 Copiar
+                </button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-value" id="statToday">0</div>
+                    <div class="stat-label">Hoje</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="statRemaining">3</div>
+                    <div class="stat-label">Restantes (grátis)</div>
+                </div>
+            </div>
+
+            <div class="limit-warning hidden" id="limitWarning">
+                <h3>🔒 Limite atingido!</h3>
+                <p>Você usou suas 3 gerações gratuitas de hoje.</p>
+                <button class="btn btn-upgrade" onclick="alert('Em breve: Versão PRO!')">
+                    Upgrade para PRO - R$ 9,90/mês
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 CPF Tools. Apenas para fins educacionais e testes.</p>
+            <p>Não nos responsabilizamos pelo uso indevido desta ferramenta.</p>
+        </div>
+    </footer>
+
+    <script src="js/cpf.js"></script>
+    <script src="js/freemium.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>
